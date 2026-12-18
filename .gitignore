@@ -1,0 +1,18 @@
+# Dataset & Hasil Preprocessing
+fruit_dataset/
+fruit_processed/
+*.zip
+
+# Model Weights
+*.keras
+*.h5
+*.pt
+*.pth
+beit_fruit_classifier/
+
+# Python / OS cache
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
